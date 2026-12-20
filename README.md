@@ -2,9 +2,6 @@
 My journey learning cloud engineering, AWS, Azure and cloud architecture.
 # My Cloud Engineering Learning Journey 
 
-## My Career Goal
-To become a Cloud Engineer and eventually progress to Cloud Architect.
-
 ## What Is Cloud Computing?
 Cloud computing means using computers, storage and other technology over the internet instead of owning all the equipment yourself.
 
