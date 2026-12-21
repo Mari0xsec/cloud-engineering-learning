@@ -26,9 +26,3 @@ Cloud computing means using computers, storage and other technology over the int
 ## What Does a Cloud Architect Do?
 A Cloud Architect designs how a cloud system should work, including its security, networking, storage and cost.
 
-## My Learning Progress
-- [x] Learned basic cloud computing concepts.
-- [x] Compared AWS and Azure fundamentals.
-- [ ] Practise AWS services.
-- [ ] Practise Azure services.
-- [ ] Build my first cloud project.
