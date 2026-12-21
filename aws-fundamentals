@@ -1,0 +1,40 @@
+# AWS Fundamentals ☁️
+This section documents my learning of Amazon Web Services as I work towards becoming a Cloud Engineer and eventually a Cloud Architect
+
+## 1. AWS Services
+
+### Amazon EC2 – Computing
+- EC2 provides virtual computers in the cloud.
+- It can run applications and websites.
+- Remember: EC2 = Cloud computer.
+
+### Amazon S3 – Storage
+- S3 stores files in the cloud.
+- It can store photos, videos, documents and backups.
+- Remember: S3 = Cloud storage.
+
+### Amazon VPC – Networking
+- VPC creates a private network inside AWS.
+- It helps control how cloud resources connect.
+- Remember: VPC = Private cloud network.
+
+### AWS IAM – Identity and Access Management
+- IAM controls who can access AWS resources.
+- It controls what users are allowed to do.
+- Remember: IAM = Who can access what?
+
+## 2. Important AWS Terms
+
+### Region
+A geographical area where AWS has cloud infrastructure.
+
+### Availability Zone
+An isolated location within an AWS Region.
+
+
+## 4. Future Practical Projects
+
+- Host a website using AWS.
+- Build a private cloud network.
+- Configure secure access using IAM.
+- Launch a virtual server using EC2.
