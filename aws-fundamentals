@@ -21,7 +21,14 @@ This section documents my learning of Amazon Web Services as I work towards beco
 ### AWS IAM – Identity and Access Management
 - IAM controls who can access AWS resources.
 - It controls what users are allowed to do.
-- Remember: IAM = Who can access what?
+
+IAM Security Principle – Least Privilege
+
+Least Privilege means giving users only the permissions they need.
+
+Users should not have unnecessary access.
+
+This helps protect AWS accounts and resources.
 
 ## 2. Important AWS Terms
 
