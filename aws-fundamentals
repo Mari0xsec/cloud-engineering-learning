@@ -18,35 +18,20 @@ This section documents my learning of Amazon Web Services as I work towards beco
 - It helps control how cloud resources connect.
 - Remember: VPC = Private cloud network.
 
-### AWS IAM – Identity and Access Management
-- IAM controls who can access AWS resources.
-- It controls what users are allowed to do.
+## AWS IAM
 
-IAM Security Principle – Least Privilege
+IAM controls who can access AWS resources and what they can do.
 
-Least Privilege means giving users only the permissions they need.
+- **User:** An individual identity.
+- **Group:** A collection of users with shared permissions.
+- **Role:** Provides temporary permissions to users or services.
+- **Least Privilege:** Give users only the permissions they need.
 
-Users should not have unnecessary access.
+## AWS Regions and Availability Zones
 
-This helps protect AWS accounts and resources.
-## IAM Users, Groups and Roles
-
-### IAM User
-An individual identity that can access AWS.
-
-### IAM Group
-A collection of users who share the same permissions.
-
-### IAM Role
-Provides temporary permissions to a person or service that needs access to AWS.
-
-### Real-world example
-An EC2 server can use an IAM role to access files in an S3 bucket without storing someone's login details.
-
-Key Notes
-- User = Individual
-- Group = Collection of users
-- Role = Temporary permissions
+- **Region:** A geographical area where AWS has infrastructure.
+- **Availability Zone:** An isolated location inside a Region.
+- Using multiple Availability Zones can improve application availability.
 
 ## 2. Important AWS Terms
 
