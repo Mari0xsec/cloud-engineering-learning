@@ -29,6 +29,24 @@ Least Privilege means giving users only the permissions they need.
 Users should not have unnecessary access.
 
 This helps protect AWS accounts and resources.
+## IAM Users, Groups and Roles
+
+### IAM User
+An individual identity that can access AWS.
+
+### IAM Group
+A collection of users who share the same permissions.
+
+### IAM Role
+Provides temporary permissions to a person or service that needs access to AWS.
+
+### Real-world example
+An EC2 server can use an IAM role to access files in an S3 bucket without storing someone's login details.
+
+Key Notes
+- User = Individual
+- Group = Collection of users
+- Role = Temporary permissions
 
 ## 2. Important AWS Terms
 
